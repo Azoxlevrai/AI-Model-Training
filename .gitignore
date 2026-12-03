@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model checkpoints and training artifacts (large binaries)
+models/
+*.pt
+*.pt.bak
+
+# Datasets and generated data (large)
+data/french_llm_data/
+data/tokenizer/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
